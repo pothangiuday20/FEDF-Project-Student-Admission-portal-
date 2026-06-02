@@ -1,0 +1,320 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Public Sans", sans-serif;
+}
+
+body {
+  background: #f7f9fb;
+}
+
+.app-container {
+  display: flex;
+}
+
+/* TOPBAR */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  z-index: 1000;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logo {
+  color: #001e40;
+}
+
+.top-nav {
+  display: flex;
+  gap: 25px;
+}
+
+.top-nav a {
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+}
+
+.top-nav .active {
+  color: #001e40;
+  border-bottom: 2px solid #001e40;
+  padding-bottom: 4px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.topbar-right input {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.icon {
+  cursor: pointer;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+}
+
+.sidebar-header h3 {
+  color: #001e40;
+}
+
+.sidebar-header p {
+  color: #777;
+  font-size: 14px;
+}
+
+.sidebar-menu {
+  margin-top: 30px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #555;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  background: #f0f4f8;
+}
+
+.active-menu {
+  background: #d0e1fb;
+  color: #001e40;
+  font-weight: bold;
+}
+
+/* MAIN */
+
+.main-content {
+  margin-left: 250px;
+  margin-top: 70px;
+  width: 100%;
+  padding: 25px;
+}
+
+.breadcrumb {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.status {
+  background: #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.content-layout {
+  display: flex;
+  gap: 20px;
+}
+
+/* LEFT PANEL */
+
+.left-panel {
+  flex: 1;
+}
+
+.student-profile {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.student-profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+}
+
+.student-profile h2 {
+  color: #001e40;
+  margin-bottom: 10px;
+}
+
+.student-profile p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.info-grid {
+  display: flex;
+  gap: 15px;
+}
+
+.info-card {
+  background: #f5f7fa;
+  padding: 15px;
+  border-radius: 10px;
+  min-width: 180px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #001e40;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* RIGHT PANEL */
+
+.right-panel {
+  width: 400px;
+}
+
+.documents-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.document-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.document-item:hover {
+  background: #f5f7fa;
+}
+
+.pdf-icon {
+  color: red;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  resize: none;
+}
+
+.checkbox {
+  margin: 15px 0;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.reject-btn,
+.approve-btn,
+.hold-btn {
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.reject-btn {
+  background: #dc2626;
+  color: white;
+  flex: 1;
+}
+
+.approve-btn {
+  background: #00b27b;
+  color: white;
+  flex: 1;
+}
+
+.hold-btn {
+  width: 100%;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .content-layout {
+    flex-direction: column;
+  }
+
+  .right-panel {
+    width: 100%;
+  }
+}
